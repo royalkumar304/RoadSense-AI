@@ -1,0 +1,30 @@
+{
+  "common": {
+    "model": "models/yolov8n.pt",
+    "epochs": 50,
+    "imgsz": 640,
+    "batch": 16,
+    "workers": 4,
+    "device": "auto",
+    "amp": true,
+    "cache": false,
+    "seed": 42,
+    "deterministic": true,
+    "optimizer": "AdamW",
+    "lr0": 0.001,
+    "patience": 15,
+    "plots": true,
+    "save": true,
+    "val": true
+  },
+  "experiments": {
+    "random_split": {
+      "data": "config/datasets/random_split.yaml",
+      "description": "YOLOv8n baseline trained on random image split"
+    },
+    "grouped_split": {
+      "data": "config/datasets/grouped_split.yaml",
+      "description": "YOLOv8n trained on leakage-free grouped split"
+    }
+  }
+}

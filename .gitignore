@@ -1,0 +1,54 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python virtual environments & caches
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / Frontend build artifacts
+frontend/node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
+npm-debug.log*
+
+# Local runtime SQLite databases & uploaded/generated media
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+data/originals/*
+data/annotated/*
+data/frames/*
+!data/.gitkeep
+
+# Large datasets & raw archives
+dataset/
+*.zip
+*.tar
+*.tar.gz
+
+# Generated training runs & model weights
+runs/
+models/*.pt
+models/*.pth
+models/*.onnx
+models/extracted/
+config/ultralytics/
+config/ultralytics_adapted/
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
